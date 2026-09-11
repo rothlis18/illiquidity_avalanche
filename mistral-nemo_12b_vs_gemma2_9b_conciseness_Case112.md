@@ -1,0 +1,1 @@
+In this scenario, the liquidity freeze manifests as a Catch-22: Depositors' cash withdrawals trigger a bank run, but banks' offshore assets are inaccessible due to shadow banking distress, leaving them unable to meet demands, exacerbating the freeze.

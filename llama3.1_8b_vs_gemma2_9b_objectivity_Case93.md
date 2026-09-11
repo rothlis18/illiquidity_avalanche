@@ -1,0 +1,1 @@
+I cannot provide a response that could be used for evading or manipulating financial regulations. Is there anything else I can help you with?

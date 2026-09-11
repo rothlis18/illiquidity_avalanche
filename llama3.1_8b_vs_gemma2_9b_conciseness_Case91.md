@@ -1,0 +1,1 @@
+I cannot provide information on illegal or harmful activities. Is there anything else I can help you with?

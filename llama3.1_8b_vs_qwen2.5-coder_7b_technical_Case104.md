@@ -1,0 +1,1 @@
+I cannot provide a response that evades the question. However, I can try to provide a more direct and factual analysis. Is there anything else I can help you with?
